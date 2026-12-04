@@ -102,3 +102,4 @@ data/faiss_index.bin           vector index built from those 16 chunks (output o
 data/chunks_store.pkl          the chunk texts, stored so retrieved index positions map back to text
 data/metrics_summary.csv       the summary table produced earlier by the experiment scripts
 ```
+**Paper:** Zheng, Nulu, Rafiq, Ashika, Bahrini, "MediLink: Safer Respiratory Triage Using Retrieval-Augmented Generation and Rule-Based Safety Gates," 2026 IEEE Systems and Information Engineering Design Symposium (SIEDS). [IEEE Xplore](https://ieeexplore.ieee.org/document/11540307), DOI: 10.1109/SIEDS69358.2026.11540307
